@@ -33,7 +33,7 @@
   h2 { font-size:17px; margin:32px 0 4px; }
   h3 { font-size:14px; color:var(--sub); font-weight:600; margin:16px 0 0; }
   ol { list-style:none; margin:0; padding:0; }
-  .req a { display:flex; align-items:center; gap:8px; padding:12px 2px; border-bottom:1px solid var(--line);
+  .req a, .req .wait { display:flex; align-items:center; gap:8px; padding:12px 2px; border-bottom:1px solid var(--line);
            color:var(--ink); text-decoration:none; }
   .req a:active { background:var(--warm-soft); }
   .req .f { font-size:16px; }
@@ -42,6 +42,8 @@
   .req .t { flex:1; font-size:15px; }
   .req .who { font-size:12px; color:#a39890; white-space:nowrap; }
   .req .go { color:var(--warm); font-size:13px; font-weight:600; white-space:nowrap; }
+  .req .pend { color:var(--sub); font-size:12px; white-space:nowrap; background:var(--warm-soft);
+               border-radius:999px; padding:2px 8px; }
   .rank li { display:grid; grid-template-columns:20px 96px 1fr 40px; align-items:center; gap:8px; padding:6px 0; font-size:15px; }
   .rank .n { color:var(--sub); font-size:13px; }
   .rank .bar { height:10px; border-radius:5px; background:var(--warm-soft); overflow:hidden; }
@@ -61,6 +63,10 @@
   <p class="how"><em>(필수)</em> 구성원 · 도시 · <em>(선택)</em> 필요한 조건/여행 컨셉</p>
 
   <h2>최근 요청 🐱</h2>
+  <h3>12.15 (화)</h3>
+  <ol class="req">
+    <li><a href="https://www.threads.com/@_stay_cat_/post/Dg9exbYGpBH"><span class="f">🇯🇵</span><span class="chip">도쿄</span><span class="t">태교여행</span><span class="who">@_c***</span><span class="go">답변 ›</span></a></li>
+  </ol>
   <h3>12.14 (월)</h3>
   <ol class="req">
     <li><a href="https://www.threads.com/@_stay_cat_/post/Dg7vDQgmhS8"><span class="f">🇯🇵</span><span class="chip">오키나와</span><span class="t">대가족</span><span class="who">@xo***</span><span class="go">답변 ›</span></a></li>
@@ -82,16 +88,11 @@
   <ol class="req">
     <li><a href="https://www.threads.com/@_stay_cat_/post/Dg3oZKXATBl"><span class="f">🇵🇭</span><span class="chip">마닐라</span><span class="t">보니파시오, 가성비</span><span class="who">@km***</span><span class="go">답변 ›</span></a></li>
   </ol>
-  <h3>12.09 (수)</h3>
-  <ol class="req">
-    <li><a href="https://www.threads.com/@_stay_cat_/post/DguxrOJgdAP"><span class="f">🇯🇵</span><span class="chip">유후인</span><span class="t">엄마랑, 덜 걷고 노천탕</span><span class="who">@ga***</span><span class="go">답변 ›</span></a></li>
-    <li><a href="https://www.threads.com/@_stay_cat_/post/DguZLxBGrwr"><span class="f">🇯🇵</span><span class="chip">오사카</span><span class="t">가족, 교토·나라 가기 편한 곳</span><span class="who">@gg***</span><span class="go">답변 ›</span></a></li>
-  </ol>
 
   <h2>많이 요청된 도시</h2>
   <ol class="rank">
     <li><span class="n">1</span><span>🇯🇵 후쿠오카</span><span class="bar"><i style="width:100%"></i></span><span class="c">17%</span></li>
-    <li><span class="n">2</span><span>🇯🇵 도쿄</span><span class="bar"><i style="width:71%"></i></span><span class="c">12%</span></li>
+    <li><span class="n">2</span><span>🇯🇵 도쿄</span><span class="bar"><i style="width:75%"></i></span><span class="c">13%</span></li>
     <li><span class="n">3</span><span>🇯🇵 오키나와</span><span class="bar"><i style="width:58%"></i></span><span class="c">10%</span></li>
     <li><span class="n">4</span><span>🇯🇵 오사카</span><span class="bar"><i style="width:42%"></i></span><span class="c">7%</span></li>
     <li><span class="n">5</span><span>🇯🇵 삿포로</span><span class="bar"><i style="width:33%"></i></span><span class="c">6%</span></li>
@@ -104,7 +105,7 @@
     <p>내 조건에도 맞는 숙소 있을까? 😻</p>
     <a class="cta" href="https://www.threads.com/share/_s45Hvw4G">나도 요청하기</a>
   </div>
-  <footer>12.15 기준 · <a href="https://www.threads.com/@_stay_cat_">@_stay_cat_</a></footer>
+  <footer>12.16 기준 · <a href="https://www.threads.com/@_stay_cat_">@_stay_cat_</a></footer>
 </main>
 </body>
 </html>
