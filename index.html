@@ -54,6 +54,21 @@
   footer { margin-top:22px; text-align:center; font-size:12px; color:var(--sub); }
   footer a { color:var(--sub); }
 </style>
+<script>
+/* Threads·인스타·카톡 등 앱 안 브라우저에서 열리면 휴대폰 기본 브라우저로 넘긴다 */
+(function () {
+  var ua = navigator.userAgent || "";
+  if (!/Barcelona|Instagram|FBAN|FBAV|FB_IAB|KAKAOTALK|NAVER\(inapp|Line\/|DaumApps|everytimeApp|; wv\)/i.test(ua)) return;
+  var url = location.href;
+  if (/KAKAOTALK/i.test(ua)) { location.href = "kakaotalk://web/openExternal?url=" + encodeURIComponent(url); return; }
+  if (/Line\//i.test(ua)) { location.href = url + (url.indexOf("?") < 0 ? "?" : "&") + "openExternalBrowser=1"; return; }
+  if (/Android/i.test(ua)) {
+    location.href = "intent://" + url.replace(/^https?:\/\//, "") + "#Intent;scheme=https;end";
+  } else if (/iPhone|iPad|iPod/i.test(ua)) {
+    location.href = "x-safari-" + url;
+  }
+})();
+</script>
 </head>
 <body>
 <main>
